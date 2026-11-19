@@ -31,7 +31,7 @@ The traverser’s getMetricValue method performs a depth-first search across the
 * **Dependency Inversion Principle:** Decouples the traversal tools from the complex implementations so changes to one structure do not break the other, making the system cleaner, more robust, and maintainable.
 
 ### Where to find code:
-[Iterator classes](https://github.com/Rennatha778/comp3607_Group15/tree/main/src/java/plugin/Iterators/java)
+[Iterator classes](https://github.com/Rennatha778/comp3607_Group15/tree/main/src/java/plugin/Iterators)
 
 ## Adapter
 ### Problem solved:
