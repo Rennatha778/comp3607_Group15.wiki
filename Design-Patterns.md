@@ -54,7 +54,7 @@ Inside the TreeMapTraverser class, the getMetricValue method checks the consolid
 * **Open/Closed Principle & Scalability:** New adapter classes can be added to support additional tree map variations without altering existing class code or having to introduce a long parameter list and complex switch statement.
 
 ### Where to find code:
-[Strategy classes](https://github.com/Rennatha778/comp3607_Group15.git/tree/main/src/java/plugin/Adapters/java)
+[Strategy classes](https://github.com/Rennatha778/comp3607_Group15/tree/main/src/main/java/plugin/Adapters/java)
 
 ## Strategy 
 ### Problem solved:
@@ -76,7 +76,7 @@ The MainExtensionPluginRunner creates a ReportGenerationContext and passes in a 
 
 
 ### Where to find code:
-[Strategy classes](https://github.com/Rennatha778/comp3607_Group15.git/tree/main/src/java/plugin/FileGenerators/java)
+[Strategy classes](https://github.com/Rennatha778/comp3607_Group15/tree/main/src/main/java/plugin/FileGenerators/java)
 
 ## Facade 
 ### Problem solved:
@@ -96,4 +96,4 @@ BlueJ interacts with MainExtensionPluginRunner as the main extension entry point
 * **Open/Closed Principle:** Allows additional subsystems to be introduced with minimal impact on existing subsystems, while the facade coordinates the new capabilities.
 
 ### Where to find code:
-[Facade classes](https://github.com/Rennatha778/comp3607_Group15.git/tree/main/src/java/plugin)
+[Facade classes](https://github.com/Rennatha778/comp3607_Group15/tree/main/src/main/java/plugin)
