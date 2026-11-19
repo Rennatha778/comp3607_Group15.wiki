@@ -31,7 +31,7 @@ The traverser’s getMetricValue method performs a depth-first search across the
 * **Dependency Inversion Principle:** Decouples the traversal tools from the complex implementations so changes to one structure do not break the other, making the system cleaner, more robust, and maintainable.
 
 ### Where to find code:
-[Iterator classes](https://github.com/Rennatha778/comp3607_Group15.git/main/src/java/plugin/Iterators/java)
+[Iterator classes](https://github.com/Rennatha778/comp3607_Group15/tree/main/src/java/plugin/Iterators/java)
 
 ## Adapter
 ### Problem solved:
@@ -40,10 +40,10 @@ Since ByKeyIterator and ByValueIterator classes cannot directly accept every spe
 ## Participants:
 * **TreeMapTraverser (Client):** This accepts the client interface so that it can receive and pass wrapped tree map instances for traversal.
 * **AdapterInterface (Client Interface):** This interface defines the method that all subclasses must implement (getMap()).
-* ** DataAdapter (Concrete Adapter): ** The concrete adapter that contains a specific tree map type which is accepted by the iterators.
-* ** IntAdapter (Concrete Adapter): ** The concrete adapter that contains a specific tree map type which is accepted by the iterators.
-* ** LongAdapter (Concrete Adapter): ** The concrete adapter that contains a specific tree map type which is accepted by the iterators.
-* ** TreeMapAdapter (Concrete Adapter): ** The concrete adapter that contains a specific tree map type which is accepted by the iterators.
+* **DataAdapter (Concrete Adapter):** The concrete adapter that contains a specific tree map type which is accepted by the iterators.
+* **IntAdapter (Concrete Adapter):** The concrete adapter that contains a specific tree map type which is accepted by the iterators.
+* **LongAdapter (Concrete Adapter):** The concrete adapter that contains a specific tree map type which is accepted by the iterators.
+* **TreeMapAdapter (Concrete Adapter):** The concrete adapter that contains a specific tree map type which is accepted by the iterators.
 
 ### How it works: 
 Inside the TreeMapTraverser class, the getMetricValue method checks the consolidated tree map level by level. At each level, it instantiates the matching adapter class with that level's TreeMap. It then wraps the adapter in a concrete iterator and then uses that iterator to traverse through the entries.
@@ -70,9 +70,9 @@ The Strategy pattern lets multiple report-generation approaches share a single i
 The MainExtensionPluginRunner creates a ReportGenerationContext and passes in a concrete strategy (such as JSONFileGenerator or PDFFileGenerator). When the createReport method is called on the context class, with the consolidated tree map passed into it, the context delegates to its stored strategy's generateReport method which produces a report based on its internal logic and the tree map passed into it.
 
 ### Benefits:
-***Open/Closed Principle & Scalability:** New report formats can be added by creating a new ReportGenerationStrategy implementation without modifying existing context or client code.
+* **Open/Closed Principle & Scalability:** New report formats can be added by creating a new ReportGenerationStrategy implementation without modifying existing context or client code.
 
-Decoupling & Clarity: Separates the logic for choosing and calling a specific report type from actual file specific formatting logic.
+* **Decoupling & Clarity:** Separates the logic for choosing and calling a specific report type from actual file specific formatting logic.
 
 
 ### Where to find code:
@@ -93,7 +93,7 @@ BlueJ interacts with MainExtensionPluginRunner as the main extension entry point
 ### Benefits 
 * **Modularity & Single Responsibility:** Splits distinct responsibilities across focused classes instead of concentrating everything in one bulky class.
 
-Open/Closed Principle: Allows additional subsystems to be introduced with minimal impact on existing subsystems, while the facade coordinates the new capabilities.
+* **Open/Closed Principle:** Allows additional subsystems to be introduced with minimal impact on existing subsystems, while the facade coordinates the new capabilities.
 
 ### Where to find code:
 [Facade classes](https://github.com/Rennatha778/comp3607_Group15.git/tree/main/src/java/plugin)
